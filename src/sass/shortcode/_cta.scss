@@ -1,0 +1,44 @@
+/*--------------------------------------------------------------
+  12. CTA – GetKickz
+----------------------------------------------------------------*/
+.cs_cta.cs_style_1 {
+  position: relative;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(120deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0.5) 100%);
+    pointer-events: none;
+  }
+  .container {
+    position: relative;
+    z-index: 1;
+  }
+  .cs_cta_title {
+    letter-spacing: -0.02em;
+  }
+  .cs_btn.cs_style_1 {
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+    &:hover {
+      box-shadow: 0 6px 24px rgba(230, 57, 70, 0.35);
+    }
+  }
+  &.cs_type_1 {
+    .cs_cta_in {
+      max-width: 710px;
+      margin-left: auto;
+    }
+  }
+}
+.cs_cta.cs_style_2 {
+  height: 300px;
+  padding: 24px;
+  display: flex;
+  justify-content: flex-end;
+  align-items: flex-end;
+  &.cs_type_1 {
+    min-height: 400px;
+    height: 100%;
+    align-items: flex-start;
+  }
+}
